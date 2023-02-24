@@ -1,1 +1,1 @@
-Welcome to the sw-tweakwise wiki!
+On these pages, you will find some information about how to use the Tweakwise for Shopware 6 extension.
