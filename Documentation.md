@@ -1,0 +1,1 @@
+This page will provide some documentation how to use the Shopware 6 for Tweakwise extension.
